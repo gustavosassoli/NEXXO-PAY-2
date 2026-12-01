@@ -8,7 +8,7 @@
   "functions": {
     "api/**/*.ts": {
       "maxDuration": 30,
-      "runtime": "edge"
+      "runtime": "nodejs20.x"
     }
   },
   "headers": [
